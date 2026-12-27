@@ -1,0 +1,25 @@
+{
+ "suite": "layout",
+ "browser": "chrome 151.0.7922.137",
+ "seconds": 44,
+ "rows": [
+  {
+   "id": "L13",
+   "title": "Windows below the size of a tablet: the whole page is shown smaller, nothing is squeezed",
+   "result": "pass",
+   "note": "205 screens measured"
+  },
+  {
+   "id": "L4",
+   "title": "Laptops and a desktop monitor",
+   "result": "pass",
+   "note": "123 screens measured"
+  },
+  {
+   "id": "L8",
+   "title": "Text contrast on every screen, day",
+   "result": "pass",
+   "note": "3359 texts, lowest 4.85"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "suite": "flows",
+ "browser": "webkit 15.4",
+ "seconds": 103,
+ "rows": [
+  {
+   "id": "F1.1",
+   "title": "Routine: sign in, wristband, 14 digits, review, submit, shared",
+   "result": "pass",
+   "note": "18 touches: bed, wristband, 14 digits, Review, Submit"
+  },
+  {
+   "id": "F1.2",
+   "title": "Routine: a physician on another tablet sees it after sharing",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F2.1",
+   "title": "Interrupted: Save draft and lock, colleague cannot see values, author resumes",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F2.2",
+   "title": "Interrupted: the page is closed in the middle of a number",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F3.1",
+   "title": "Offline: saved on the tablet, edited, sent once with the same ID",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F3.2",
+   "title": "Offline: another tablet says Unknown, not Missing, and shows no value",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F4.1",
+   "title": "Abnormal: 82 % is accepted, flagged in the page, measured again and linked",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F4.2",
+   "title": "Abnormal: a flagged value in a normal round needs no extra tap",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F5.1",
+   "title": "Correction: request, approve, original kept, visible on the print",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F5.2",
+   "title": "Correction: declined with a reason the nurse can read",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F6.1",
+   "title": "History: trends, gap, exact values; a physician has nothing to edit with",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F7.1",
+   "title": "Ward review: whole shift, gaps, ask a nurse, read the answer",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "F7.2",
+   "title": "Export: gaps, repeats and corrections are printed, Print opens the print dialog",
+   "result": "pass",
+   "note": ""
+  }
+ ]
+}

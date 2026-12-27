@@ -1,0 +1,25 @@
+{
+ "suite": "layout",
+ "browser": "webkit 18.5",
+ "seconds": 88,
+ "rows": [
+  {
+   "id": "L11",
+   "title": "Every button, key and row on every screen answers a real touch in its middle",
+   "result": "pass",
+   "note": "1215 touches"
+  },
+  {
+   "id": "L2",
+   "title": "iPad 10.9 and Android 10.1",
+   "result": "pass",
+   "note": "123 screens measured"
+  },
+  {
+   "id": "L7",
+   "title": "Laptops with an enlarged display, old projectors, browser bars showing",
+   "result": "pass",
+   "note": "205 screens measured"
+  }
+ ]
+}

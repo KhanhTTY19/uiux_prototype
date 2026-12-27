@@ -1,0 +1,31 @@
+{
+ "suite": "demo",
+ "browser": "firefox 139.0",
+ "seconds": 115,
+ "rows": [
+  {
+   "id": "D1",
+   "title": "Demo script on an iPad in Safari, 1080 × 786",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "title": "Demo script on a small laptop with a mouse, 1366 × 650",
+   "result": "fail",
+   "note": "locator.click: Timeout 12000ms exceeded."
+  },
+  {
+   "id": "D5",
+   "title": "Demo script on a laptop at an old projector, browser bars showing, mouse, 1280 × 552",
+   "result": "fail",
+   "note": "locator.click: Timeout 12000ms exceeded."
+  },
+  {
+   "id": "D7",
+   "title": "Demo script by a fast presenter: half a second between two touches, never waiting for the app, 1180 × 820",
+   "result": "pass",
+   "note": ""
+  }
+ ]
+}

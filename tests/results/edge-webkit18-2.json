@@ -1,0 +1,109 @@
+{
+ "suite": "edge",
+ "browser": "webkit 18.5",
+ "seconds": 101,
+ "rows": [
+  {
+   "id": "E02",
+   "title": "Three wrong PINs: 30 s wait, keys do nothing, then it works again",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E05",
+   "title": "Double tap: the second touch never reaches the next screen",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E08",
+   "title": "Next field: 74 moves on, 29 waits, impossible numbers are refused",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E11",
+   "title": "Absent nurse: a newer reading stops the old draft before it can be sent",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E14",
+   "title": "Two patients swap beds: the draft follows the patient",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E17",
+   "title": "Roles: typed addresses lead home, IT never sees a patient",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E20",
+   "title": "Correction of the patient: struck out here, copied there, both linked",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E23",
+   "title": "Storage is full: the page says so and keeps working",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E26",
+   "title": "Demo tools: hide and bring back, reset, every scene opens",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E30",
+   "title": "Back button of the tablet after Submit: no dead page",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E33",
+   "title": "Table of one bed: no number is ever cut in half, whatever the width",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E36",
+   "title": "Browser that blocks storage: the app works and says that nothing is kept",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E39",
+   "title": "The first digit typed right after the wristband check is not lost, the second landing of a double tap is",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E41",
+   "title": "Turning the tablet in the middle of a number: same field, same digits",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E45",
+   "title": "Something unforeseen breaks: back to the start page with what was typed, never a dead page",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E48",
+   "title": "Habits at a laptop: Enter after the PIN, Enter or a space after every number, a key held down, other number rows",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E51",
+   "title": "A tablet that hangs 0.6 s at every change: a double click still counts once, nothing is pressed on a screen nobody has seen yet, no digit is lost",
+   "result": "not run",
+   "note": "presses cannot be sent to a busy page in this browser (608 ms apart)"
+  }
+ ]
+}

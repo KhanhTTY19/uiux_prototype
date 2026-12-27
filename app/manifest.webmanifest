@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "PulseCare ICU",
+  "short_name": "PulseCare",
+  "description": "Student prototype for recording vital signs in a 12-bed ICU. All patients are fictional.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#10181F",
+  "theme_color": "#18232C",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

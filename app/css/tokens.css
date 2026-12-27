@@ -1,0 +1,65 @@
+/* PulseCare ICU: design tokens. Every colour pair used for text is checked by tests/layout.mjs (L8 day, L9 night). */
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: block; src: url("../fonts/be-vietnam-pro-400.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 500; font-display: block; src: url("../fonts/be-vietnam-pro-500.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: block; src: url("../fonts/be-vietnam-pro-600.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 700; font-display: block; src: url("../fonts/be-vietnam-pro-700.woff2") format("woff2"); }
+
+:root, [data-theme="day"] {
+  color-scheme: light; color-scheme: only light;      /* no forced dark mode of a browser */
+  --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* surfaces: white page, grey bar on top, as in the wireframe */
+  --bg: #FFFFFF;      --bar: #EEF2F6;
+  --tint: #F5F8FA;    /* quiet blocks: patient strip, notes */
+  --key: #EDF2F6;     /* keys, side buttons of a stepper */
+  --ink: #1A2B3C;     --ink-2: #4C5E6F;    --ink-3: #5E6F7F;
+  --line: #DAE2E9;    /* hairline around cards and between rows */
+  --edge: #8193A3;    /* box you type into */
+  --shade: rgba(22, 36, 50, .38);
+
+  /* one accent: filled = the main action or the current choice, as text = can be tapped */
+  --primary: #2B4C72; --on-primary: #FFFFFF; --primary-press: #1E3857;
+  --primary-ink: #2B4C72; --primary-soft: #E6EDF5; --focus: #1769C2;
+
+  /* status: one meaning each, always with an icon and a word */
+  --flag: #A92A21;    --flag-soft: #FDEEEC;   /* outside the alert limits, nothing else */
+  --due: #7F4600;     --due-soft: #FFF5E1;    --due-solid: #FFDF9F; --on-due: #4E2B00;   /* work to do */
+  --sync: #35459E;    --sync-soft: #EDF0FD;   /* still on one tablet */
+  --ok: #1D6B41;      --ok-soft: #EAF6EE;
+  --link: #0B6461;    --link-soft: #E3F4F2;   /* repeat of an earlier reading */
+  --amend: #70307F;   --amend-soft: #F6ECF8;  /* corrected, original kept */
+  --unk: #4C5E6F;     --unk-soft: #F0F3F6;
+
+  /* charts */
+  --series: #2B4C72;  --series-2: #6B8DAD;  --grid: #E4EAEF;  --limit: #7D8C99; --gap: #F0F3F6;
+
+  /* type; --t-min only for chart labels and the chips inside the shift sheet */
+  --t-min: 13px; --t-xs: 14px; --t-s: 15px; --t-m: 16px; --t-l: 18px; --t-xl: 23px; --t-num: 33px; --t-hero: 48px;
+
+  /* touch: smallest height of anything a gloved nurse has to hit */
+  --tap: 56px; --gap-key: 10px;
+
+  /* corners */
+  --r-s: 8px; --r: 12px; --r-l: 14px;
+}
+
+[data-theme="night"] {
+  color-scheme: dark;
+  --bg: #10181F;      --bar: #18232C;
+  --tint: #17212A;    --key: #202D38;
+  --ink: #DCE4EA;     --ink-2: #A8B6C1;    --ink-3: #96A5B0;
+  --line: #2A3843;    --edge: #6B7F8E;     --shade: rgba(0, 0, 0, .6);
+
+  --primary: #356C9F; --on-primary: #F6F9FC; --primary-press: #28557F;
+  --primary-ink: #A0C9EA; --primary-soft: #1F3448; --focus: #8CC4F2;
+
+  --flag: #FF9F94;    --flag-soft: #3A1F1C;
+  --due: #F0C07A;     --due-soft: #30260F;    --due-solid: #6A4E12; --on-due: #FFE3AE;
+  --sync: #B5BEFF;    --sync-soft: #232951;
+  --ok: #92D4AA;      --ok-soft: #17301F;
+  --link: #84D2CC;    --link-soft: #11312F;
+  --amend: #E3AEE9;   --amend-soft: #341E39;
+  --unk: #B2BFC9;     --unk-soft: #212D37;
+
+  --series: #A0C9EA;  --series-2: #6E93B3;  --grid: #22303A;  --limit: #80929E; --gap: #1A252E;
+}

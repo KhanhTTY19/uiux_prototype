@@ -1,0 +1,25 @@
+{
+ "suite": "clock",
+ "browser": "webkit 18.5",
+ "seconds": 277,
+ "rows": [
+  {
+   "id": "C1",
+   "title": "Signing in, ward and recording, through the next day",
+   "result": "pass",
+   "note": "924 screens drawn, up to 27 hours later"
+  },
+  {
+   "id": "C2",
+   "title": "Reading, correcting, reviewing and printing, through the next day",
+   "result": "pass",
+   "note": "798 screens drawn, up to 27 hours later"
+  },
+  {
+   "id": "C3",
+   "title": "Three hours without a touch: nothing grows, nothing is lost, work goes on",
+   "result": "pass",
+   "note": "saved data 79236 → 79236 characters"
+  }
+ ]
+}

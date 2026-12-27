@@ -1,0 +1,23 @@
+/* Every state of every screen, reachable without typing. Used by the layout test, the random test and the pictures in docs/screens. */
+const MAI = 'ICU-14089', ANH = 'ICU-14106';
+const as = (tab, id, to) => `{const S=PC.S;S.tablet='${tab}';const t=S.tablets['${tab}'];t.session={uid:'${id}',since:PC.now(),touch:Date.now(),checked:{}};PC.mem.tab=null;PC.commit();PC.go('${to}')}`;
+const form = (raw, to) => `PC.scene('start');${as('T3', 'H-017', 'ward')};{const d=PC.ops.startDraft('${MAI}','round');d.matchedIn=PC.tab().session.since;d.savedAt=PC.now();Object.assign(d.raw,${JSON.stringify(raw)});d.active=PC.KEYS.find(k=>!d.raw[k])||null;PC.commit();PC.go('${to}/'+d.id)}`;
+const FULL = { sbp: '118', dbp: '76', hr: '74', rr: '16', spo2: '97', temp: '368' }, HALF = { sbp: '118', dbp: '76', hr: '74' };
+export const STATES = [
+  ['01-sign-in', `PC.scene('start')`], ['01-sign-in-draft-kept', `PC.scene('resume')`],
+  ['02-ward', `PC.scene('start');${as('T3', 'H-017', 'ward')}`], ['02-ward-my-beds', `PC.scene('start');${as('T3', 'H-017', 'ward')};PC.mem.filter='mine'`], ['02-ward-resume', `PC.scene('resume');${as('T3', 'H-017', 'ward')}`], ['02-ward-physician', `PC.scene('spo2');${as('T1', 'T-008', 'ward')}`], ['02-ward-offline', `PC.scene('offline');PC.go('ward')`],
+  ['03-bed', `PC.scene('start');${as('T3', 'H-017', 'bed/' + MAI)}`], ['03-bed-wrong-wristband', `PC.scene('start');${as('T3', 'H-017', 'bed/' + MAI)};PC.mem.wrong={pid:'${MAI}',id:'${ANH}'}`], ['03-bed-no-match', `PC.scene('start');${as('T3', 'H-017', 'bed/' + MAI)};PC.mem.wrong={pid:'${MAI}',none:true}`], ['03-bed-colleague-draft', `PC.scene('resume');${as('T3', 'L-024', 'bed/' + MAI)}`],
+  ['04-record', form(HALF, 'record')], ['04-record-flag-and-refused', form({ sbp: '118', dbp: '76', hr: '301', rr: '16', spo2: '82' }, 'record')], ['04-record-not-obtained', form(HALF, 'record'), `PC.mem.reasons=true`], ['04-record-left-hand', form(HALF, 'record') + `;PC.S.prefs.pad['H-017']='left';PC.commit()`],
+  ['04-record-newer', form(HALF, 'record') + `;PC.shiftClock(12e4);PC.act.devent({v:'other'})`], ['04b-compare', form(HALF, 'record') + `;PC.shiftClock(12e4);PC.act.devent({v:'other'});PC.go('compare/'+Object.keys(PC.tab().drafts)[0])`],
+  ['05-review', form(FULL, 'review')], ['05-review-offline', form(FULL, 'review') + `;PC.ops.setNet('T3','offline')`],
+  ['06-status-undo', form(FULL, 'review') + `;PC.cfg.undoMs=6e4;PC.go('status/'+PC.ops.submit(Object.values(PC.tab().drafts)[0]))`], ['06-status-shared', `PC.scene('spo2');PC.go('status/T3-216')`], ['06-status-offline', `PC.scene('offline');PC.go('status/T3-214')`],
+  ['07-drafts-sync', `PC.scene('offline')`], ['07-drafts-sync-two', form(HALF, 'sync')],
+  ['08-alerts', `PC.scene('spo2')`], ['09-observation-open', `PC.scene('spo2');PC.go('obs/T3-216?k=spo2')`], ['09-observation-repeat', `PC.scene('shift');${as('T1', 'T-008', 'obs/T3-216?k=spo2')}`], ['09-observation-corrected', `PC.scene('shift');{const c=Object.values(PC.S.corrections).find(x=>x.id==='C-007');PC.go('obs/'+c.oid+'?k=temp')}`],
+  ['10-history-all', `PC.scene('spo2');${as('T1', 'T-008', 'history/ICU-14094')}`], ['10-history-spo2', `PC.scene('spo2');${as('T1', 'T-008', 'history/' + MAI)};PC.mem.hist={plot:'spo2',h:3,view:'chart'}`], ['10-history-table', `PC.scene('spo2');${as('T1', 'T-008', 'history/' + MAI)};PC.mem.hist={plot:'all',h:12,view:'table'}`],
+  ['11-correction', `PC.scene('spo2');PC.go('correct/T3-212?k=hr')`, `PC.mem.fix.raw='74'`], ['11-correction-patient', `PC.scene('spo2');PC.go('correct/T3-212?k=hr')`, `PC.mem.fix.why='patient'`], ['11-correction-time', `PC.scene('spo2');PC.go('correct/T3-212?k=hr')`, `PC.mem.fix.why='time'`], ['11b-approve', `PC.scene('shift');PC.go('approvals')`],
+  ['12-review-shift', `PC.scene('shift')`], ['12-review-shift-hr', `PC.scene('shift');PC.mem.sheet={scope:'shift',lens:'hr',sel:{pid:'${MAI}',r:PC.t.at(22)}}`], ['12-review-round', `PC.scene('shift');PC.mem.sheet={scope:'round',lens:'done',sel:null}`],
+  ['13-export-round', `PC.scene('shift');PC.go('export')`], ['13-export-shift', `PC.scene('shift');PC.mem.exp={who:'one',period:'shift',bed:'05'};PC.go('export')`], ['14-diagnostics', `PC.scene('offline');${as('T3', 'K-011', 'diag')}`]
+];
+const frame = page => page.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))));
+const run = (page, code) => page.evaluate(code => { (0, eval)(code); PC.mem.guard = 0; PC.mem.toast = ''; PC.render(); }, code);
+export async function show(page, code, then) { await run(page, "PC.mem.panel='';PC.S.prefs.pad={};" + code); await page.waitForTimeout(60); await frame(page); if (then) { await run(page, then); await frame(page); } }

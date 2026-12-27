@@ -1,0 +1,109 @@
+{
+ "suite": "edge",
+ "browser": "chrome 151.0.7922.137",
+ "seconds": 100,
+ "rows": [
+  {
+   "id": "E03",
+   "title": "Auto-lock: warns 20 s before, typing keeps it open, the draft survives",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E06",
+   "title": "Keypad: bounces are dropped, quick typing is not, a sliding finger counts",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E09",
+   "title": "Undo within 5 s gives the draft back, the ID stays the same",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E12",
+   "title": "Absent nurse: somebody records between Review and Submit",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E15",
+   "title": "Old draft: asks whether the time is still right",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E18",
+   "title": "Two nurses record the same bed: both records stay",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E21",
+   "title": "Correction of the time",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E24",
+   "title": "Damaged storage: starts with clean demo data instead of a blank page",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E27",
+   "title": "Every screen has design notes, and Escape closes what is open",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E31",
+   "title": "The app is open twice: both show the same, nothing runs in circles",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E34",
+   "title": "Telephone or tiny window: one clear sentence, and the app is back when there is room",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E37",
+   "title": "A message never stands in the way of the next touch",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E40",
+   "title": "Menu behind the name: closes with its cross and by a touch beside it",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E42",
+   "title": "Wi-Fi drops right after a colleague’s reading: what was seen does not vanish",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E46",
+   "title": "Small laptop with an enlarged display: the page gets smaller, keys and chart still answer under the pointer",
+   "result": "pass",
+   "note": "12 dots pointed at"
+  },
+  {
+   "id": "E49",
+   "title": "After the app has moved on by itself, Next field skips nothing and Delete goes back to the digit typed last",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E52",
+   "title": "Clicks that come late, in a bunch or not at all, and browsers with a strange clock: no digit is doubled, no touch is dead",
+   "result": "pass",
+   "note": ""
+  }
+ ]
+}

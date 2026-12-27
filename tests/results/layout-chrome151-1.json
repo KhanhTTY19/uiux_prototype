@@ -1,0 +1,31 @@
+{
+ "suite": "layout",
+ "browser": "chrome 151.0.7922.137",
+ "seconds": 72,
+ "rows": [
+  {
+   "id": "L1",
+   "title": "Small Android tablet and iPad in Safari",
+   "result": "pass",
+   "note": "123 screens measured"
+  },
+  {
+   "id": "L5",
+   "title": "Tablets held upright",
+   "result": "pass",
+   "note": "205 screens measured"
+  },
+  {
+   "id": "L6",
+   "title": "Submit never appears where Review was, both hands, all landscape sizes",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "L9",
+   "title": "Text contrast on every screen, night",
+   "result": "pass",
+   "note": "3359 texts, lowest 5.23"
+  }
+ ]
+}

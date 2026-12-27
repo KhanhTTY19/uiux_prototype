@@ -1,0 +1,37 @@
+{
+ "suite": "random",
+ "browser": "chrome 151.0.7922.137",
+ "seconds": 199,
+ "rows": [
+  {
+   "id": "R1",
+   "title": "A nurse taps at random",
+   "result": "pass",
+   "note": "1200 random taps, screens: lock ward bed history record sync export alerts obs correct"
+  },
+  {
+   "id": "R2",
+   "title": "A physician taps at random",
+   "result": "pass",
+   "note": "1200 random taps, screens: ward history lock obs alerts sync export bed record correct"
+  },
+  {
+   "id": "R3",
+   "title": "The head nurse taps at random",
+   "result": "pass",
+   "note": "1200 random taps, screens: sheet history obs approvals ward lock alerts export"
+  },
+  {
+   "id": "R4",
+   "title": "IT support taps at random",
+   "result": "pass",
+   "note": "1200 random taps, screens: lock diag sheet history alerts obs sync ward bed export"
+  },
+  {
+   "id": "R5",
+   "title": "Everybody, changing tablets and scenes",
+   "result": "pass",
+   "note": "1200 random taps, screens: ward history obs lock bed alerts sheet approvals sync diag export record correct"
+  }
+ ]
+}

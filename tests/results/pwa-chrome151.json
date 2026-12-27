@@ -1,0 +1,61 @@
+{
+ "suite": "pwa",
+ "browser": "chrome 151.0.7922.137",
+ "seconds": 38,
+ "rows": [
+  {
+   "id": "P1",
+   "title": "Offline copy: the server is gone, the app still starts with the same data",
+   "result": "pass",
+   "note": "32 files stored"
+  },
+  {
+   "id": "P2",
+   "title": "Update: a new version waits, is offered in the demo panel, then replaces the old one",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P3",
+   "title": "Hosts that redirect index.html to \"/\": still starts without network",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P4",
+   "title": "Manifest, icons and file list are complete, the version was renewed after the last change",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P5",
+   "title": "Opened from a folder without any server: works and remembers",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P6",
+   "title": "Touch test page: counts right, wrong, double and missed touches",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P7",
+   "title": "In a sub-folder of a host, as on GitHub Pages: installs its offline copy and starts without network",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P8",
+   "title": "From a laptop over plain http, without a certificate: works, and says that the offline copy needs HTTPS",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "P9",
+   "title": "index.html opened inside a ZIP, without its folders: says what to do",
+   "result": "pass",
+   "note": ""
+  }
+ ]
+}

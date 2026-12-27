@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<title>PulseCare ICU</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Student prototype for recording vital signs in a 12-bed ICU. All patients are fictional.">
+<meta name="theme-color" content="#18232C">
+<meta name="format-detection" content="telephone=no">
+<meta name="darkreader-lock">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="PulseCare">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<div id="root"></div>
+<div class="toosmall"><b>PulseCare ICU</b><p>This prototype is made for a 10-inch tablet. Please open it on a tablet or a laptop, make this window larger, or zoom out.</p></div>
+<noscript>PulseCare ICU needs JavaScript.</noscript>
+<script src="js/config.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/domain.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/screens/entry.js"></script>
+<script src="js/screens/clinical.js"></script>
+<script src="js/screens/wardviews.js"></script>
+<script src="js/app.js"></script>
+<script src="js/notes.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/pwa.js"></script>
+<script>
+if (window.PC && PC.start && PC.scene) PC.start();
+else document.body.textContent = 'PulseCare ICU cannot start because some of its files are missing. If it came as a ZIP file, extract the whole folder first, then open index.html again.';
+</script>
+</body>
+</html>

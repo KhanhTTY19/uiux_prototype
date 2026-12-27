@@ -1,0 +1,25 @@
+{
+ "suite": "layout",
+ "browser": "firefox 139.0",
+ "seconds": 44,
+ "rows": [
+  {
+   "id": "L10",
+   "title": "A message on the recording screen covers no button and no key, both hands, all landscape sizes",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "L12",
+   "title": "Tablets set to larger text, small Android tablets with the bars of Chrome",
+   "result": "pass",
+   "note": "164 screens measured"
+  },
+  {
+   "id": "L3",
+   "title": "Android full screen, iPad Pro",
+   "result": "pass",
+   "note": "82 screens measured"
+  }
+ ]
+}

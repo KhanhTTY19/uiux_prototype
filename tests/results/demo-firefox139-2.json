@@ -1,0 +1,31 @@
+{
+ "suite": "demo",
+ "browser": "firefox 139.0",
+ "seconds": 162,
+ "rows": [
+  {
+   "id": "D2",
+   "title": "Demo script as installed app, 1180 × 820",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "title": "Demo script on an Android tablet, 1280 × 752",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "D6",
+   "title": "Demo script from the folder, without server and network, mouse, 1536 × 690",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "D8",
+   "title": "Demo script by somebody who double-clicks every button, types on the laptop keyboard and presses Enter after it, 1366 × 650",
+   "result": "pass",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "suite": "edge",
+ "browser": "webkit 18.5",
+ "seconds": 81,
+ "rows": [
+  {
+   "id": "E01",
+   "title": "Wrong wristband: nothing starts, the right bed is one tap away",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E04",
+   "title": "Auto-lock: a touch during the warning keeps the session",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E07",
+   "title": "Keypad: no dead spot between the keys",
+   "result": "pass",
+   "note": "13299 points checked"
+  },
+  {
+   "id": "E10",
+   "title": "Not obtained: needs a reason, counts as Incomplete, a colleague can fill it",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E13",
+   "title": "Discharged while the reading waited: held, the head nurse decides",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E16",
+   "title": "Battery: 14 % asks for the charger, 4 % sends to paper, the draft stays",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E19",
+   "title": "Weak Wi-Fi: tries time out, the reading waits, the ID stays",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E22",
+   "title": "Clean the screen: nothing can be pressed for 20 s",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E25",
+   "title": "Colours: automatic night at 22:12, day at 08:00, fixed choice stays",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E28",
+   "title": "Keyboard only: sign in, open a bed, type, submit",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E29",
+   "title": "A long press on a key does not press what appears under the finger",
+   "result": "not run",
+   "note": "only Chrome lets a test hold a finger down"
+  },
+  {
+   "id": "E32",
+   "title": "Throwing a draft away is asked everywhere, and keeping it is the filled button",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E35",
+   "title": "Browser translation is switched off: it would rewrite the page under the app",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E38",
+   "title": "Answering the lock warning presses nothing else, the next touch works again",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E43",
+   "title": "Table rows answer a touch and the Enter key",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E44",
+   "title": "Swiping with a finger scrolls what is long, also when it starts on a button or a row, and opens nothing",
+   "result": "not run",
+   "note": "only Chrome lets a test drag a finger"
+  },
+  {
+   "id": "E47",
+   "title": "Double click, mouse and finger: counts once, whatever appears under the finger. Only minus and plus count twice",
+   "result": "pass",
+   "note": ""
+  },
+  {
+   "id": "E50",
+   "title": "A talk without touching: with “Never” nothing locks, and the device is asked to keep its screen lit",
+   "result": "pass",
+   "note": ""
+  }
+ ]
+}
